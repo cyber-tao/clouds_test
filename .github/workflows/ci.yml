@@ -1,0 +1,54 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_call:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: ci-${{ github.workflow }}-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  test:
+    name: build (${{ matrix.os }})
+    runs-on: ${{ matrix.os }}
+    timeout-minutes: 15
+    strategy:
+      fail-fast: false
+      matrix:
+        os: [ubuntu-latest, windows-latest, macos-latest]
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+
+      - uses: actions/setup-go@v5
+        with:
+          go-version-file: go.mod
+          cache: true
+
+      - name: go vet
+        run: go vet ./...
+
+      - name: Build and smoke test (loopback only)
+        shell: bash
+        run: |
+          set -euo pipefail
+          temp_dir="$RUNNER_TEMP"
+          if [[ "$RUNNER_OS" == Windows ]]; then
+            temp_dir=$(cygpath -u "$temp_dir")
+          fi
+          bin="$temp_dir/clouds-test-bin$(go env GOEXE)"
+          go build -o "$bin" .
+          "$bin" --help 2>&1 | grep -F 'Usage: clouds-test'
+          "$bin" --version
+          csv="$temp_dir/loopback.csv"
+          printf 'cloud,location,endpoint\nLocal,Loopback,127.0.0.1\n' > "$csv"
+          results=$("$bin" --file "$csv")
+          printf '%s\n' "$results"
+          printf '%s\n' "$results" | grep -Fx '1/1 replies'

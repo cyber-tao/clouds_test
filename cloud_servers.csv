@@ -1,33 +1,40 @@
 cloud,location,endpoint
-AWS,南非(开普敦) - South Africa(Cape Town),ec2.af-south-1.amazonaws.com
-AWS,中国(香港) - China(Hong Kong),ec2.ap-east-1.amazonaws.com
-AWS,日本(东京) - Japan(Tokyo),ec2.ap-northeast-1.amazonaws.com
-AWS,韩国(首尔) - South Korea(Seoul),ec2.ap-northeast-2.amazonaws.com
-AWS,日本(大阪) - Japan(Osaka),ec2.ap-northeast-3.amazonaws.com
-AWS,新加坡(新加坡) - Singapore(Singapore),ec2.ap-southeast-1.amazonaws.com
-AWS,澳大利亚(悉尼) - Australia(Sydney),ec2.ap-southeast-2.amazonaws.com
-AWS,印度尼西亚(雅加达) - Indonesia(Jakarta),ec2.ap-southeast-3.amazonaws.com
-AWS,澳大利亚(墨尔本) - Australia(Melbourne),ec2.ap-southeast-4.amazonaws.com
-AWS,印度(孟买) - India(Mumbai),ec2.ap-south-1.amazonaws.com
-AWS,印度(海得拉巴) - India(Hyderabad),ec2.ap-south-2.amazonaws.com
-AWS,加拿大(多伦多) - Canada(Toronto),ec2.ca-central-1.amazonaws.com
-AWS,德国(法兰克福) - Germany(Frankfurt),ec2.eu-central-1.amazonaws.com
-AWS,瑞士(苏黎世) - Switzerland(Zurich),ec2.eu-central-2.amazonaws.com
-AWS,瑞典(斯德哥尔摩) - Sweden(Stockholm),ec2.eu-north-1.amazonaws.com
-AWS,意大利(米兰) - Italy(Milan),ec2.eu-south-1.amazonaws.com
-AWS,西班牙(马德里) - Spain(Madrid),ec2.eu-south-2.amazonaws.com
-AWS,爱尔兰(都柏林) - Ireland(Dublin),ec2.eu-west-1.amazonaws.com
-AWS,英国(伦敦) - United Kingdom(London),ec2.eu-west-2.amazonaws.com
-AWS,法国(巴黎) - France(Paris),ec2.eu-west-3.amazonaws.com
-AWS,阿联酋(迪拜) - United Arab Emirates(Dubai),ec2.me-central-1.amazonaws.com
-AWS,巴林(麦纳麦) - Bahrain(Manama),ec2.me-south-1.amazonaws.com
-AWS,巴西(圣保罗) - Brazil(S?o Paulo),ec2.sa-east-1.amazonaws.com
-AWS,美国(弗吉尼亚) - United States(Virginia),ec2.us-east-1.amazonaws.com
-AWS,美国(俄亥俄) - United States(Ohio),ec2.us-east-2.amazonaws.com
-AWS,美国(加利福尼亚) - United States(California),ec2.us-west-1.amazonaws.com
-AWS,美国(俄勒冈) - United States(Oregon),ec2.us-west-2.amazonaws.com
-AWS,中国(北京) - China(Beijing),ec2.cn-north-1.amazonaws.com.cn
-AWS,中国(银川) - China(Yinchuan),ec2.cn-northwest-1.amazonaws.com.cn
+AWS,南非(开普敦) - South Africa(Cape Town),13.245.0.253
+AWS,中国(香港) - China(Hong Kong),16.162.0.253
+AWS,中国(台北) - China(Taipei),43.213.3.242
+AWS,日本(东京) - Japan(Tokyo),13.112.63.251
+AWS,韩国(首尔) - South Korea(Seoul),13.124.63.251
+AWS,日本(大阪) - Japan(Osaka),13.208.32.253
+AWS,新加坡(新加坡) - Singapore(Singapore),3.0.0.9
+AWS,澳大利亚(悉尼) - Australia(Sydney),13.54.63.252
+AWS,印度尼西亚(雅加达) - Indonesia(Jakarta),108.136.157.181
+AWS,澳大利亚(墨尔本) - Australia(Melbourne),16.50.164.255
+AWS,马来西亚 - Malaysia,43.216.149.220
+AWS,新西兰 - New Zealand,3.102.141.118
+AWS,泰国 - Thailand,43.208.90.158
+AWS,印度(孟买) - India(Mumbai),13.126.0.252
+AWS,印度(海得拉巴) - India(Hyderabad),18.60.8.120
+AWS,加拿大(中部) - Canada(Central),35.182.0.251
+AWS,加拿大(卡尔加里) - Canada(Calgary),40.176.100.29
+AWS,德国(法兰克福) - Germany(Frankfurt),18.153.7.254
+AWS,瑞士(苏黎世) - Switzerland(Zurich),16.62.132.214
+AWS,瑞典(斯德哥尔摩) - Sweden(Stockholm),13.50.0.254
+AWS,意大利(米兰) - Italy(Milan),15.161.0.254
+AWS,西班牙(马德里) - Spain(Madrid),18.100.135.187
+AWS,爱尔兰(都柏林) - Ireland(Dublin),18.201.2.254
+AWS,英国(伦敦) - United Kingdom(London),18.175.28.254
+AWS,法国(巴黎) - France(Paris),35.180.0.253
+AWS,以色列(特拉维夫) - Israel(Tel Aviv),51.16.235.176
+AWS,阿联酋 - United Arab Emirates,3.28.180.35
+AWS,巴林 - Bahrain,15.184.0.253
+AWS,墨西哥(中部) - Mexico(Central),78.12.118.87
+AWS,巴西(圣保罗) - Brazil(São Paulo),18.231.0.252
+AWS,美国(弗吉尼亚北部) - United States(Northern Virginia),34.192.0.54
+AWS,美国(俄亥俄) - United States(Ohio),3.13.0.254
+AWS,美国(加利福尼亚北部) - United States(Northern California),13.56.63.251
+AWS,美国(俄勒冈) - United States(Oregon),18.246.28.254
+AWS,中国(北京) - China(Beijing),43.196.0.253
+AWS,中国(宁夏) - China(Ningxia),43.192.0.113
 Aliyun,中国(北京) - China(Beijing),www.oss-cn-beijing.aliyuncs.com
 Aliyun,中国(成都) - China(Chengdu),www.oss-cn-chengdu.aliyuncs.com
 Aliyun,中国(广州) - China(Guangzhou),www.oss-cn-guangzhou.aliyuncs.com
@@ -37,23 +44,27 @@ Aliyun,中国(呼和浩特) - China(Hohhot),www.oss-cn-huhehaote.aliyuncs.com
 Aliyun,中国(青岛) - China(Qingdao),www.oss-cn-qingdao.aliyuncs.com
 Aliyun,中国(上海) - China(Shanghai),www.oss-cn-shanghai.aliyuncs.com
 Aliyun,中国(深圳) - China(Shenzhen),www.oss-cn-shenzhen.aliyuncs.com
-Aliyun,中国(乌兰浩特) - China(Ulanhot),www.oss-cn-wulanchabu.aliyuncs.com
+Aliyun,中国(乌兰察布) - China(Ulanqab),www.oss-cn-wulanchabu.aliyuncs.com
 Aliyun,中国(张家口) - China(Zhangjiakou),www.oss-cn-zhangjiakou.aliyuncs.com
+Aliyun,中国(中卫) - China(Zhongwei),oss-cn-zhongwei.aliyuncs.com
 Aliyun,中国(香港) - China(Hong Kong),www.oss-cn-hongkong.aliyuncs.com
 Aliyun,日本(东京) - Japan(Tokyo),www.oss-ap-northeast-1.aliyuncs.com
 Aliyun,韩国(首尔) - South Korea(Seoul),www.oss-ap-northeast-2.aliyuncs.com
-Aliyun,印度(孟买) - India(Mumbai),www.oss-ap-south-1.aliyuncs.com
 Aliyun,新加坡(新加坡) - Singapore(Singapore),www.oss-ap-southeast-1.aliyuncs.com
-Aliyun,澳大利亚(悉尼) - Australia(Sydney),www.oss-ap-southeast-2.aliyuncs.com
 Aliyun,马来西亚(吉隆坡) - Malaysia(Kuala Lumpur),www.oss-ap-southeast-3.aliyuncs.com
+Aliyun,马来西亚(柔佛) - Malaysia(Johor),oss-ap-southeast-8.aliyuncs.com
 Aliyun,印度尼西亚(雅加达) - Indonesia(Jakarta),www.oss-ap-southeast-5.aliyuncs.com
 Aliyun,菲律宾(马尼拉) - Philippines(Manila),www.oss-ap-southeast-6.aliyuncs.com
 Aliyun,泰国(曼谷) - Thailand(Bangkok),www.oss-ap-southeast-7.aliyuncs.com
 Aliyun,德国(法兰克福) - Germany(Frankfurt),www.oss-eu-central-1.aliyuncs.com
 Aliyun,英国(伦敦) - United Kingdom(London),www.oss-eu-west-1.aliyuncs.com
+Aliyun,法国(巴黎) - France(Paris),oss-eu-west-2.aliyuncs.com
 Aliyun,阿联酋(迪拜) - United Arab Emirates(Dubai),www.oss-me-east-1.aliyuncs.com
+Aliyun,沙特阿拉伯(利雅得合作地域) - Saudi Arabia(Riyadh Partner Region),oss-me-central-1.aliyuncs.com
 Aliyun,美国(弗吉尼亚) - United States(Virginia),www.oss-us-east-1.aliyuncs.com
 Aliyun,美国(硅谷) - United States(Silicon Valley),www.oss-us-west-1.aliyuncs.com
+Aliyun,墨西哥 - Mexico,oss-na-south-1.aliyuncs.com
+Aliyun,巴西(圣保罗) - Brazil(São Paulo),oss-sa-east-1.aliyuncs.com
 Oracle,韩国(春川) - South Korea(Chuncheon),objectstorage.ap-chuncheon-1.oraclecloud.com
 Oracle,印度(海得拉巴) - India(Hyderabad),objectstorage.ap-hyderabad-1.oraclecloud.com
 Oracle,日本(大阪) - Japan(Osaka),objectstorage.ap-osaka-1.oraclecloud.com
@@ -67,7 +78,7 @@ Oracle,美国(凤凰城) - United States(Phoenix),objectstorage.us-phoenix-1.ora
 Oracle,美国(圣何塞) - United States(San Jose),objectstorage.us-sanjose-1.oraclecloud.com
 Oracle,加拿大(蒙特利尔) - Canada(Montreal),objectstorage.ca-montreal-1.oraclecloud.com
 Oracle,加拿大(多伦多) - Canada(Toronto),objectstorage.ca-toronto-1.oraclecloud.com
-Oracle,英国(加的夫) - United Kingdom(Cardiff),objectstorage.uk-cardiff-1.oraclecloud.com
+Oracle,英国(纽波特) - United Kingdom(Newport),objectstorage.uk-cardiff-1.oraclecloud.com
 Oracle,英国(伦敦) - United Kingdom(London),objectstorage.uk-london-1.oraclecloud.com
 Oracle,荷兰(阿姆斯特丹) - Netherlands(Amsterdam),objectstorage.eu-amsterdam-1.oraclecloud.com
 Oracle,德国(法兰克福) - Germany(Frankfurt),objectstorage.eu-frankfurt-1.oraclecloud.com
@@ -75,7 +86,29 @@ Oracle,瑞士(苏黎世) - Switzerland(Zurich),objectstorage.eu-zurich-1.oraclec
 Oracle,阿联酋(迪拜) - United Arab Emirates(Dubai),objectstorage.me-dubai-1.oraclecloud.com
 Oracle,沙特阿拉伯(吉达) - Saudi Arabia(Jeddah),objectstorage.me-jeddah-1.oraclecloud.com
 Oracle,智利(圣地亚哥) - Chile(Santiago),objectstorage.sa-santiago-1.oraclecloud.com
-Oracle,巴西(圣保罗) - Brazil(S?o Paulo),objectstorage.sa-saopaulo-1.oraclecloud.com
+Oracle,巴西(圣保罗) - Brazil(São Paulo),objectstorage.sa-saopaulo-1.oraclecloud.com
+Oracle,巴西(维涅杜) - Brazil(Vinhedo),objectstorage.sa-vinhedo-1.oraclecloud.com
+Oracle,智利(瓦尔帕莱索) - Chile(Valparaíso),objectstorage.sa-valparaiso-1.oraclecloud.com
+Oracle,哥伦比亚(波哥大) - Colombia(Bogotá),objectstorage.sa-bogota-1.oraclecloud.com
+Oracle,法国(巴黎) - France(Paris),objectstorage.eu-paris-1.oraclecloud.com
+Oracle,法国(马赛) - France(Marseille),objectstorage.eu-marseille-1.oraclecloud.com
+Oracle,印度尼西亚(巴淡岛) - Indonesia(Batam),objectstorage.ap-batam-1.oraclecloud.com
+Oracle,以色列(耶路撒冷) - Israel(Jerusalem),objectstorage.il-jerusalem-1.oraclecloud.com
+Oracle,意大利(米兰) - Italy(Milan),objectstorage.eu-milan-1.oraclecloud.com
+Oracle,意大利(都灵) - Italy(Turin),objectstorage.eu-turin-1.oraclecloud.com
+Oracle,马来西亚(古来2) - Malaysia(Kulai 2),objectstorage.ap-kulai-2.oraclecloud.com
+Oracle,墨西哥(克雷塔罗) - Mexico(Querétaro),objectstorage.mx-queretaro-1.oraclecloud.com
+Oracle,墨西哥(蒙特雷) - Mexico(Monterrey),objectstorage.mx-monterrey-1.oraclecloud.com
+Oracle,摩洛哥(卡萨布兰卡) - Morocco(Casablanca),objectstorage.af-casablanca-1.oraclecloud.com
+Oracle,沙特阿拉伯(利雅得) - Saudi Arabia(Riyadh),objectstorage.me-riyadh-1.oraclecloud.com
+Oracle,新加坡(新加坡) - Singapore(Singapore),objectstorage.ap-singapore-1.oraclecloud.com
+Oracle,新加坡(西部) - Singapore(West),objectstorage.ap-singapore-2.oraclecloud.com
+Oracle,南非(约翰内斯堡) - South Africa(Johannesburg),objectstorage.af-johannesburg-1.oraclecloud.com
+Oracle,西班牙(马德里) - Spain(Madrid),objectstorage.eu-madrid-1.oraclecloud.com
+Oracle,西班牙(马德里3) - Spain(Madrid 3),objectstorage.eu-madrid-3.oraclecloud.com
+Oracle,瑞典(斯德哥尔摩) - Sweden(Stockholm),objectstorage.eu-stockholm-1.oraclecloud.com
+Oracle,阿联酋(阿布扎比) - United Arab Emirates(Abu Dhabi),objectstorage.me-abudhabi-1.oraclecloud.com
+Oracle,美国(芝加哥) - United States(Chicago),objectstorage.us-chicago-1.oraclecloud.com
 Baidu,中国(保定) - China(Baoding),www.bd.bcebos.com
 Baidu,中国(北京) - China(Beijing),www.bj.bcebos.com
 Baidu,中国(广州) - China(Guangzhou),www.gz.bcebos.com
@@ -83,63 +116,100 @@ Baidu,中国(上海) - China(Shanghai),www.fsh.bcebos.com
 Baidu,中国(苏州) - China(Suzhou),www.su.bcebos.com
 Baidu,中国(武汉) - China(Wuhan),www.fwh.bcebos.com
 Baidu,中国(香港) - China(Hong Kong),www.hkg.bcebos.com
-Baidu,新加坡(新加坡) - Singapore(Singapore),www.sin.bcebos.com
-Huawei,中国(北京) - China(Beijing),www.obs-website.cn-north-1.myhuaweicloud.com
-Huawei,中国(北京) - China(Beijing),www.obs-website.cn-north-4.myhuaweicloud.com
-Huawei,中国(乌兰浩特) - China(Ulanhot),www.obs-website.cn-north-9.myhuaweicloud.com
+Baidu,中国(成都) - China(Chengdu),cd.bcebos.com
+Baidu,中国(阳泉) - China(Yangquan),yq.bcebos.com
+Huawei,中国(北京一) - China(Beijing 1),www.obs-website.cn-north-1.myhuaweicloud.com
+Huawei,中国(北京四) - China(Beijing 4),www.obs-website.cn-north-4.myhuaweicloud.com
+Huawei,中国(乌兰察布一) - China(Ulanqab 1),www.obs-website.cn-north-9.myhuaweicloud.com
+Huawei,中国(青岛) - China(Qingdao),obs.cn-east-5.myhuaweicloud.com
+Huawei,中国(华北三) - China(North 3),obs.cn-north-12.myhuaweicloud.com
+Huawei,中国(华东二) - China(East 2),obs.cn-east-4.myhuaweicloud.com
 Huawei,中国(广州) - China(Guangzhou),www.obs-website.cn-south-1.myhuaweicloud.com
 Huawei,中国(贵阳) - China(Guiyang),www.obs-website.cn-southwest-2.myhuaweicloud.com
-Huawei,中国(上海) - China(Shanghai),www.obs-website.cn-east-2.myhuaweicloud.com
-Huawei,中国(上海) - China(Shanghai),www.obs-website.cn-east-3.myhuaweicloud.com
+Huawei,中国(上海二) - China(Shanghai 2),www.obs-website.cn-east-2.myhuaweicloud.com
+Huawei,中国(上海一) - China(Shanghai 1),www.obs-website.cn-east-3.myhuaweicloud.com
 Huawei,中国(香港) - China(Hong Kong),www.obs-website.ap-southeast-1.myhuaweicloud.com
 Huawei,泰国(曼谷) - Thailand(Bangkok),www.obs-website.ap-southeast-2.myhuaweicloud.com
 Huawei,新加坡(新加坡) - Singapore(Singapore),www.obs-website.ap-southeast-3.myhuaweicloud.com
-Huawei,墨西哥(墨西哥城) - Mexico(Mexico City),www.obs-website.na-mexico-1.myhuaweicloud.com
-Huawei,墨西哥(墨西哥城) - Mexico(Mexico City),www.obs-website.la-north-2.myhuaweicloud.com
-Huawei,巴西(圣保罗) - Brazil(S?o Paulo),www.obs-website.sa-brazil-1.myhuaweicloud.com
+Huawei,印度尼西亚(雅加达) - Indonesia(Jakarta),obs.ap-southeast-4.myhuaweicloud.com
+Huawei,菲律宾(马尼拉) - Philippines(Manila),obs.ap-southeast-5.myhuaweicloud.com
+Huawei,墨西哥(墨西哥城一) - Mexico(Mexico City 1),www.obs-website.na-mexico-1.myhuaweicloud.com
+Huawei,墨西哥(墨西哥城二) - Mexico(Mexico City 2),www.obs-website.la-north-2.myhuaweicloud.com
+Huawei,巴西(圣保罗) - Brazil(São Paulo),www.obs-website.sa-brazil-1.myhuaweicloud.com
 Huawei,智利(圣地亚哥) - Chile(Santiago),www.obs-website.la-south-2.myhuaweicloud.com
 Huawei,南非(约翰内斯堡) - South Africa(Johannesburg),www.obs-website.af-south-1.myhuaweicloud.com
-Huawei,俄罗斯(莫斯科) - Russia(Moscow),obs.ru-moscow-1.hc.sbercloud.ru
+Huawei,埃及(开罗) - Egypt(Cairo),obs.af-north-1.myhuaweicloud.com
+Huawei,沙特阿拉伯(利雅得) - Saudi Arabia(Riyadh),obs.me-east-1.myhuaweicloud.com
+Huawei,土耳其(伊斯坦布尔) - Türkiye(Istanbul),obs.tr-west-1.myhuaweicloud.com
 Tencent,中国(北京) - China(Beijing),www.cos-website.ap-beijing.myqcloud.com
 Tencent,中国(成都) - China(Chengdu),www.cos-website.ap-chengdu.myqcloud.com
 Tencent,中国(重庆) - China(Chongqing),www.cos-website.ap-chongqing.myqcloud.com
 Tencent,中国(广州) - China(Guangzhou),www.cos-website.ap-guangzhou.myqcloud.com
 Tencent,中国(南京) - China(Nanjing),www.cos-website.ap-nanjing.myqcloud.com
 Tencent,中国(上海) - China(Shanghai),www.cos-website.ap-shanghai.myqcloud.com
-Tencent,中国(北京) - China(Beijing),www.cos-website.ap-beijing-fsi.myqcloud.com
-Tencent,中国(上海) - China(Shanghai),www.cos-website.ap-shanghai-fsi.myqcloud.com
-Tencent,中国(深圳) - China(Shenzhen),www.cos-website.ap-shenzhen-fsi.myqcloud.com
+Tencent,中国(北京金融专区) - China(Beijing Finance),www.cos-website.ap-beijing-fsi.myqcloud.com
+Tencent,中国(上海金融专区) - China(Shanghai Finance),www.cos-website.ap-shanghai-fsi.myqcloud.com
+Tencent,中国(深圳金融专区) - China(Shenzhen Finance),www.cos-website.ap-shenzhen-fsi.myqcloud.com
 Tencent,中国(香港) - China(Hong Kong),www.cos-website.ap-hongkong.myqcloud.com
 Tencent,泰国(曼谷) - Thailand(Bangkok),www.cos-website.ap-bangkok.myqcloud.com
 Tencent,印度尼西亚(雅加达) - Indonesia(Jakarta),www.cos-website.ap-jakarta.myqcloud.com
-Tencent,印度(孟买) - India(Mumbai),www.cos-website.ap-mumbai.myqcloud.com
 Tencent,韩国(首尔) - South Korea(Seoul),www.cos-website.ap-seoul.myqcloud.com
 Tencent,新加坡(新加坡) - Singapore(Singapore),www.cos-website.ap-singapore.myqcloud.com
 Tencent,日本(东京) - Japan(Tokyo),www.cos-website.ap-tokyo.myqcloud.com
+Tencent,日本(大阪) - Japan(Osaka),cos.ap-osaka.myqcloud.com
+Tencent,马来西亚(新山) - Malaysia(Johor Bahru),cos.ap-johorbahru.myqcloud.com
 Tencent,德国(法兰克福) - Germany(Frankfurt),www.cos-website.eu-frankfurt.myqcloud.com
-Tencent,俄罗斯(莫斯科) - Russia(Moscow),www.cos-website.eu-moscow.myqcloud.com
+Tencent,沙特阿拉伯(利雅得) - Saudi Arabia(Riyadh),cos.me-saudi-arabia.myqcloud.com
 Tencent,美国(阿什本) - United States(Ashburn),www.cos-website.na-ashburn.myqcloud.com
 Tencent,美国(硅谷) - United States(Silicon Valley),www.cos-website.na-siliconvalley.myqcloud.com
-Tencent,加拿大(多伦多) - Canada(Toronto),www.cos-website.na-toronto.myqcloud.com
-Tencent,巴西(圣保罗) - Brazil(S?o Paulo),www.cos-website.sa-saopaulo.myqcloud.com
+Tencent,巴西(圣保罗) - Brazil(São Paulo),www.cos-website.sa-saopaulo.myqcloud.com
 Linode,美国(纽瓦克) - United States(Newark),speedtest.newark.linode.com
 Linode,美国(亚特兰大) - United States(Atlanta),speedtest.atlanta.linode.com
 Linode,美国(达拉斯) - United States(Dallas),speedtest.dallas.linode.com
 Linode,美国(弗里蒙特) - United States(Fremont),speedtest.fremont.linode.com
 Linode,加拿大(多伦多) - Canada(Toronto),speedtest.toronto1.linode.com
 Linode,德国(法兰克福) - Germany(Frankfurt),speedtest.frankfurt.linode.com
+Linode,德国(法兰克福2) - Germany(Frankfurt 2),de-fra-2.speedtest.linode.com
 Linode,英国(伦敦) - United Kingdom(London),speedtest.london.linode.com
+Linode,英国(伦敦2) - United Kingdom(London 2),gb-lon.speedtest.linode.com
 Linode,新加坡(新加坡) - Singapore(Singapore),speedtest.singapore.linode.com
-Linode,日本(东京) - Japan(Tokyo),speedtest.tokyo2.linode.com
+Linode,新加坡(新加坡2) - Singapore(Singapore 2),sg-sin-2.speedtest.linode.com
+Linode,日本(东京2) - Japan(Tokyo 2),speedtest.tokyo2.linode.com
+Linode,日本(东京3) - Japan(Tokyo 3),jp-tyo-3.speedtest.linode.com
 Linode,印度(孟买) - India(Mumbai),speedtest.mumbai1.linode.com
+Linode,印度(孟买2) - India(Mumbai 2),in-bom-2.speedtest.linode.com
 Linode,澳大利亚(悉尼) - Australia(Sydney),speedtest.syd1.linode.com
+Linode,澳大利亚(墨尔本) - Australia(Melbourne),au-mel.speedtest.linode.com
+Linode,美国(芝加哥) - United States(Chicago),speedtest.chicago.linode.com
+Linode,美国(西雅图) - United States(Seattle),speedtest.seattle.linode.com
+Linode,美国(洛杉矶) - United States(Los Angeles),speedtest.los-angeles.linode.com
+Linode,美国(迈阿密) - United States(Miami),speedtest.miami.linode.com
+Linode,美国(华盛顿特区) - United States(Washington DC),speedtest.washington.linode.com
+Linode,美国(华盛顿特区2) - United States(Washington DC 2),us-iad-2.speedtest.linode.com
+Linode,荷兰(阿姆斯特丹) - Netherlands(Amsterdam),speedtest.amsterdam.linode.com
+Linode,法国(巴黎) - France(Paris),speedtest.paris.linode.com
+Linode,法国(巴黎2) - France(Paris 2),fr-par-2.speedtest.linode.com
+Linode,瑞典(斯德哥尔摩) - Sweden(Stockholm),speedtest.stockholm.linode.com
+Linode,意大利(米兰) - Italy(Milan),speedtest.milan.linode.com
+Linode,西班牙(马德里) - Spain(Madrid),speedtest.madrid.linode.com
+Linode,日本(大阪) - Japan(Osaka),speedtest.osaka.linode.com
+Linode,印度尼西亚(雅加达) - Indonesia(Jakarta),speedtest.jakarta.linode.com
+Linode,巴西(圣保罗) - Brazil(São Paulo),speedtest.sao-paulo.linode.com
+Linode,印度(金奈) - India(Chennai),speedtest.chennai.linode.com
 Ucloud,中国(北京) - China(Beijing),www.cn-bj.ufileos.com
 Ucloud,中国(广州) - China(Guangzhou),www.cn-gd.ufileos.com
 Ucloud,中国(上海) - China(Shanghai),www.cn-sh2.ufileos.com
 Ucloud,中国(香港) - China(Hong Kong),www.hk.ufileos.com
 Ucloud,中国(台北) - China(Taipei),www.tw-tp.ufileos.com
 Ucloud,尼日利亚(拉各斯) - Nigeria(Lagos),www.afr-nigeria.ufileos.com
-Ucloud,巴西(圣保罗) - Brazil(S?o Paulo),www.bra-saopaulo.ufileos.com
+Ucloud,巴西(圣保罗) - Brazil(São Paulo),www.bra-saopaulo.ufileos.com
+Ucloud,中国(乌兰察布) - China(Ulanqab),www.cn-wlcb.ufileos.com
+Ucloud,中国(贵阳) - China(Guiyang),www.cn-guiyang1.ufileos.com
+Ucloud,泰国(曼谷) - Thailand(Bangkok),www.th-bkk.ufileos.com
+Ucloud,俄罗斯(莫斯科) - Russia(Moscow),www.rus-mosc.ufileos.com
+Ucloud,美国(丹佛) - United States(Denver),www.us-den.ufileos.com
+Ucloud,巴基斯坦(卡拉奇) - Pakistan(Karachi),www.pk-khi.ufileos.com
+Ucloud,哈萨克斯坦(阿拉木图) - Kazakhstan(Almaty),www.kz-ala.ufileos.com
 Ucloud,德国(法兰克福) - Germany(Frankfurt),www.ge-fra.ufileos.com
 Ucloud,印度尼西亚(雅加达) - Indonesia(Jakarta),www.idn-jakarta.ufileos.com
 Ucloud,印度(孟买) - India(Mumbai),www.ind-mumbai.ufileos.com
@@ -167,7 +237,7 @@ Vultr,美国(达拉斯) - United States(Dallas),tx-us-ping.vultr.com
 Vultr,美国(西雅图) - United States(Seattle),wa-us-ping.vultr.com
 Vultr,加拿大(多伦多) - Canada(Toronto),tor-ca-ping.vultr.com
 Vultr,墨西哥(墨西哥城) - Mexico(Mexico City),mex-mx-ping.vultr.com
-Vultr,巴西(圣保罗) - Brazil(S?o Paulo),sao-br-ping.vultr.com
+Vultr,巴西(圣保罗) - Brazil(São Paulo),sao-br-ping.vultr.com
 Vultr,德国(法兰克福) - Germany(Frankfurt),fra-de-ping.vultr.com
 Vultr,西班牙(马德里) - Spain(Madrid),mad-es-ping.vultr.com
 Vultr,法国(巴黎) - France(Paris),par-fr-ping.vultr.com
@@ -175,8 +245,20 @@ Vultr,英国(伦敦) - United Kingdom(London),lon-gb-ping.vultr.com
 Vultr,荷兰(阿姆斯特丹) - Netherlands(Amsterdam),ams-nl-ping.vultr.com
 Vultr,波兰(华沙) - Poland(Warsaw),waw-pl-ping.vultr.com
 Vultr,瑞典(斯德哥尔摩) - Sweden(Stockholm),sto-se-ping.vultr.com
-Contabo,美国(纽约) - United States(New York),144.126.148.2
-Contabo,美国(西雅图) - United States(Seattle),144.126.144.2
-Contabo,美国(圣路易斯) - United States(St. Louis),209.126.15.91
-Contabo,新加坡(新加坡) - Singapore(Singapore),103.164.55.91
-Contabo,德国(慕尼黑) - Germany(Munich),91.194.91.216
+Vultr,日本(大阪) - Japan(Osaka),osk-jp-ping.vultr.com
+Vultr,英国(曼彻斯特) - United Kingdom(Manchester),man-uk-ping.vultr.com
+Vultr,意大利(米兰) - Italy(Milan),mxp-it-ping.vultr.com
+Vultr,印度(班加罗尔) - India(Bengaluru),blr-in-ping.vultr.com
+Vultr,印度(孟买) - India(Mumbai),bom-in-ping.vultr.com
+Vultr,印度(德里国家首都辖区) - India(Delhi NCR),del-in-ping.vultr.com
+Vultr,以色列(特拉维夫) - Israel(Tel Aviv),tlv-il-ping.vultr.com
+Vultr,南非(约翰内斯堡) - South Africa(Johannesburg),jnb-za-ping.vultr.com
+Vultr,智利(圣地亚哥) - Chile(Santiago),scl-cl-ping.vultr.com
+Contabo,美国(西雅图) - United States(Seattle),sea.speedtest.contabo.net
+Contabo,美国(圣路易斯) - United States(St. Louis),stl.speedtest.contabo.net
+Contabo,新加坡(新加坡) - Singapore(Singapore),sin.speedtest.contabo.net
+Contabo,日本(东京) - Japan(Tokyo),tyo.speedtest.contabo.net
+Contabo,印度(孟买) - India(Mumbai),bom.speedtest.contabo.net
+Contabo,英国(朴次茅斯) - United Kingdom(Portsmouth),pme.speedtest.contabo.net
+Contabo,澳大利亚(悉尼) - Australia(Sydney),syd.speedtest.contabo.net
+Contabo,欧盟(对象存储) - European Union(Object Storage),eu2.contabostorage.com

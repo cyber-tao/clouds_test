@@ -1,0 +1,110 @@
+name: Package and release
+
+on:
+  push:
+    tags: ['v*']
+  workflow_dispatch:
+    inputs:
+      version:
+        description: Version string for the build (e.g. v1.0.0)
+        required: false
+        default: dev
+        type: string
+
+permissions:
+  contents: read
+
+jobs:
+  package:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+
+      - uses: actions/setup-go@v5
+        with:
+          go-version-file: go.mod
+
+      - name: Build release assets
+        env:
+          TAG: ${{ github.ref_name }}
+          VERSION: ${{ inputs.version }}
+        run: |
+          if [[ "$GITHUB_EVENT_NAME" == push ]]; then
+            [[ "$TAG" =~ ^v[0-9]+\.[0-9]+\.[0-9]+$ ]] || { echo "Unsupported release tag: $TAG" >&2; exit 1; }
+            VERSION=$TAG
+          fi
+          bash scripts/package-release.sh --version "$VERSION" --output "$RUNNER_TEMP/dist"
+          (cd "$RUNNER_TEMP/dist" && sha256sum -c SHA256SUMS)
+
+      - uses: actions/upload-artifact@v4
+        with:
+          name: clouds-test-release
+          path: ${{ runner.temp }}/dist/*
+          if-no-files-found: error
+
+  verify:
+    if: github.event_name == 'push'
+    permissions:
+      contents: read
+    uses: ./.github/workflows/ci.yml
+
+  publish:
+    if: github.event_name == 'push'
+    needs: [package, verify]
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/download-artifact@v4
+        with:
+          name: clouds-test-release
+          path: dist
+
+      - name: Publish verified assets
+        env:
+          GH_TOKEN: ${{ github.token }}
+          TAG: ${{ github.ref_name }}
+        run: |
+          (cd dist && sha256sum -c SHA256SUMS)
+          gh release create "$TAG" --repo "$GITHUB_REPOSITORY" --verify-tag --draft --generate-notes dist/*
+          gh release edit "$TAG" --repo "$GITHUB_REPOSITORY" --draft=false --latest
+
+  launch:
+    name: live launcher (${{ matrix.os }})
+    needs: publish
+    permissions: {}
+    runs-on: ${{ matrix.os }}
+    timeout-minutes: 10
+    strategy:
+      fail-fast: false
+      matrix:
+        os: [ubuntu-latest, windows-latest, macos-latest]
+    steps:
+      - name: Run the Bash quick start (loopback)
+        if: runner.os != 'Windows'
+        shell: bash
+        run: |
+          set -euo pipefail
+          csv="$RUNNER_TEMP/loopback.csv"
+          printf 'cloud,location,endpoint\nLocal,Loopback,127.0.0.1\n' > "$csv"
+          launcher="https://raw.githubusercontent.com/$GITHUB_REPOSITORY/HEAD/scripts/run-clouds-test.sh"
+          results=$(curl -fsSL --proto '=https' "$launcher" | bash -s -- --file "$csv" 2>&1)
+          printf '%s\n' "$results"
+          printf '%s\n' "$results" | grep -F "clouds-test: release $GITHUB_REF_NAME "
+          printf '%s\n' "$results" | grep -Fx '1/1 replies'
+
+      - name: Run the PowerShell quick start (loopback)
+        if: runner.os == 'Windows'
+        shell: pwsh
+        run: |
+          $csv = Join-Path $env:RUNNER_TEMP 'loopback.csv'
+          Set-Content -Encoding utf8 -LiteralPath $csv -Value @('cloud,location,endpoint', 'Local,Loopback,127.0.0.1')
+          $url = "https://raw.githubusercontent.com/$env:GITHUB_REPOSITORY/HEAD/scripts/run-clouds-test.ps1"
+          & ([scriptblock]::Create((irm $url))) --file $csv 2>&1 | Tee-Object -Variable results
+          if ($LASTEXITCODE -ne 0 -or '1/1 replies' -notin $results) { throw 'Expected a loopback reply from the downloaded binary.' }
+          $version = & ([scriptblock]::Create((irm $url))) --version
+          if ($LASTEXITCODE -ne 0 -or $version -ne "clouds-test $env:GITHUB_REF_NAME") { throw "Unexpected binary version: $version" }
