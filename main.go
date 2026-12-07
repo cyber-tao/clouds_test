@@ -65,19 +65,22 @@ func run(ctx context.Context, args []string, out, diag io.Writer) int {
 		fmt.Fprintf(diag, "ICMP is unavailable: %v\n", err)
 		return 1
 	}
-	fmt.Fprintf(diag, "Testing %d endpoints...\n", len(targets))
+	diagView, restoreDiag := terminalFor(diag)
+	defer restoreDiag()
+	progress := startProbeProgress(diag, diagView, len(targets))
 	results := make([]result, 0, len(targets))
 	for r := range runProbes(ctx, ping, targets, data.publicOnly, o.workers) {
 		results = append(results, r)
-		if len(results)%progressInterval == 0 || len(results) == len(targets) {
-			fmt.Fprintf(diag, "Completed %d/%d probes\n", len(results), len(targets))
-		}
+		progress.update(len(results))
 	}
+	progress.finish(len(results))
 	if ctx.Err() != nil {
 		fmt.Fprintln(diag, "Test interrupted.")
 		return 130
 	}
-	writeReport(out, results, o)
+	outView, restoreOut := terminalFor(out)
+	defer restoreOut()
+	writeReport(out, results, o, outView)
 	for _, r := range results {
 		if r.status != localFailure {
 			return 0

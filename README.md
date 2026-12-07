@@ -56,6 +56,8 @@ The examples use the extracted macOS/Linux binary. On Windows, substitute the `.
 | `--no-update` | Skip the online CSV request; still run probes using the cache or bundled list. |
 | `--version` | Print the program version without making a network request. |
 
+On a supported terminal, the CLI shows a live progress bar and bordered result tables. As in the Python version, latency is green below 100 ms, yellow from 100 ms up to (but not including) 200 ms, and red at 200 ms or above or when a probe fails. Set `NO_COLOR=1` to disable color. Redirected output uses plain text.
+
 ## Server list and measurement limits
 
 On each run without `--file` or `--no-update`, the program tries to fetch the latest [server list](https://raw.githubusercontent.com/cyber-tao/clouds_test/HEAD/cloud_servers.csv) from GitHub. If the download or validation fails, it uses the last valid user cache, then the list bundled with the binary. It prints the source it used. Updating the published CSV does not require rebuilding the CLI. The launcher and the CSV update are independent: the launcher needs Internet access to get a program, while a downloaded binary can use its bundled list without GitHub access.
